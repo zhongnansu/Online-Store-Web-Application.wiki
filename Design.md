@@ -1,2 +1,2 @@
 ## UML
-![UML](https://cloudinary.com/console/media_library#/dialog/image/upload/uml_xj6slr)
+![UML](http://res.cloudinary.com/dhiat9kvf/image/upload/v1519504687/uml_xj6slr.jpg)
