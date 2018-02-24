@@ -1,6 +1,6 @@
 ## Project
-* [Problem Statement](https://github.com/zhongnansu/Online-Store-Web-Application/wiki/Project)
-* [Proposed Solution](https://github.com/zhongnansu/Online-Store-Web-Application/wiki/Project)
+* [Problem Statement](https://github.com/zhongnansu/Online-Store-Web-Application/wiki/Project#problem-statement)
+* [Proposed Solution](https://github.com/zhongnansu/Online-Store-Web-Application/wiki/Project#proposed-solution)
 
 ## Design
 * [UML](https://github.com/zhongnansu/Online-Store-Web-Application/wiki/Design#uml)
