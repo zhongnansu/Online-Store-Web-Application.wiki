@@ -3,5 +3,5 @@
 * [Proposed Solution](https://github.com/zhongnansu/Online-Store-Web-Application/wiki/Project)
 
 ## Design
-* [UML](https://github.com/zhongnansu/Online-Store-Web-Application/wiki/Project)
+* [UML](https://github.com/zhongnansu/Online-Store-Web-Application/wiki/Design)
  
