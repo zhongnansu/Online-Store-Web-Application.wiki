@@ -4,4 +4,4 @@
 
 ## Design
 * [UML](https://github.com/zhongnansu/Online-Store-Web-Application/wiki/Design)
- 
+* [Description](https://github.com/zhongnansu/Online-Store-Web-Application/wiki/Design)
