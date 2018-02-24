@@ -1,8 +1,6 @@
 ## Project
 * [Problem Statement](https://github.com/zhongnansu/Online-Store-Web-Application/wiki/Project)
-* [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-* [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [API Reference](http://onevcat.github.io/Kingfisher/)
+* [Proposed Solution](https://github.com/zhongnansu/Online-Store-Web-Application/wiki/Project)
 
 ## Migration Guide
 * [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
