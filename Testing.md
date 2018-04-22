@@ -18,3 +18,14 @@
 
 ***
 ## Use Case 5
+
+
+***
+## Use Case 6
+
+
+***
+## Use Case 7
+
+***
+## Use Case Optional
