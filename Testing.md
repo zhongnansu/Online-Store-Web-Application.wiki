@@ -1,9 +1,7 @@
-# Testing 
-
-***
-
 
 ## Use Case 1
+### User to User Relation
+1. Log in as u 
 
 ***
 ## Use Case 2
