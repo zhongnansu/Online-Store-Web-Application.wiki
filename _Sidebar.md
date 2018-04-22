@@ -5,3 +5,5 @@
 ## Design
 * [UML](https://github.com/zhongnansu/Online-Store-Web-Application/wiki/Design#uml)
 * [Description](https://github.com/zhongnansu/Online-Store-Web-Application/wiki/Design#description)
+
+## Installation and Configuration
