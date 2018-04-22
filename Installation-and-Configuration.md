@@ -1,6 +1,6 @@
 ## Installation and Configuration
 
-We already set up the application
+We already set up the application on AWS, just use the url listed below.
 
 
 Use url [HomePage](http://cs5200spring2018su-env.us-east-2.elasticbeanstalk.com/index) as the homepage. 
