@@ -7,3 +7,4 @@
 * [Description](https://github.com/zhongnansu/Online-Store-Web-Application/wiki/Design#description)
 
 ## Installation and Configuration
+* [DETAILS]https://github.com/zhongnansu/Online-Store-Web-Application/wiki/Installation-and-Configuration#installation-and-configuration
