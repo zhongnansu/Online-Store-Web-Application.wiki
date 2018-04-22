@@ -15,8 +15,11 @@
 * [Use Case 3](https://github.com/zhongnansu/Online-Store-Web-Application/wiki/Testing#use-case-3)
 * [Use Case 4](https://github.com/zhongnansu/Online-Store-Web-Application/wiki/Testing#use-case-4)
 * [Use Case 5](https://github.com/zhongnansu/Online-Store-Web-Application/wiki/Testing#use-case-5)
+* [Use Case 6](https://github.com/zhongnansu/Online-Store-Web-Application/wiki/Testing#use-case-6)
+* [Use Case 7](https://github.com/zhongnansu/Online-Store-Web-Application/wiki/Testing#use-case-7)
+* [Use Case Optional](https://github.com/zhongnansu/Online-Store-Web-Application/wiki/Testing#use-case-optional)
 
 
 ## YouTube Video
-* [YouTube]()
+* [YouTube](https://github.com/zhongnansu/Online-Store-Web-Application/wiki/YouTube-Video)
 
